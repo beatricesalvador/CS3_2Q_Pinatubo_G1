@@ -1,8 +1,8 @@
 # CS3_2Q_Pinatubo_G1
 
 ## Beatrice D. Salvador
-- I'm Bea; I sit at Computer 03 🤪😲😲😲😲😲😲😲
-- what ❓ kind 😊 of computer 💻 sings 🎤 the best 🥇 ???????? a Dell 🥶🥶🥶🥶🥶🥶🤧😇😇😇😇😹😹😹😹😹😹😹😹😹😹
+- Hello I'm Beatrice Dela Cruz Salvador born May 5, 2012 in Victoriano Luna General Hospital 🏃‍♀️‍➡️🙈
+- what kind of computer sings the best ???????? a Dell 🥶
 
 ## Samantha Rose S. Deocampo
 - Hi I'm Sam and I am the cutest in our group 😁😊😋😎😍😘🤑
