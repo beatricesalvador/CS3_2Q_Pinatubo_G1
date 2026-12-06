@@ -9,6 +9,7 @@ class Song:
     def __str__(self):
             return (
         f"{self.title} - {self.artist} "
+        f"| Album: {self.album}"
         f"| Duration: {self.duration} "
         f"| Release: {self.release}"
      )
