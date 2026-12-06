@@ -1,4 +1,4 @@
-# (29) Beatrice D. Salvador
+#Beatrice D. Salvador
 class Playlist:
     songs = [] #holds all songs in the playlist
     def add(self,song):
